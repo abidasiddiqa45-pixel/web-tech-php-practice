@@ -1,0 +1,5 @@
+[
+    {"id": 1, "name": "Rahim Uddin",   "student_id": "22-12345-1", "email": "rahim@example.com",  "department": "CSE", "cgpa": 3.75},
+    {"id": 2, "name": "Karim Ahmed",   "student_id": "22-23456-2", "email": "karim@example.com",  "department": "EEE", "cgpa": 3.40},
+    {"id": 3, "name": "Sumaiya Akter", "student_id": "23-34567-1", "email": "sumaiya@example.com","department": "BBA", "cgpa": 3.90}
+]
