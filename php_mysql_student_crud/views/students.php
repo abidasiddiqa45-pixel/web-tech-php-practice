@@ -6,6 +6,12 @@
 </head>
 <body>
     <h1>Student Records</h1>
+    <p style="color:green;">
+    <b>&#10004; Database connected</b><br>
+    Server: <?php echo htmlspecialchars($pdo->getAttribute(PDO::ATTR_SERVER_VERSION)); ?><br>
+    Database: <?php echo htmlspecialchars($pdo->query('SELECT DATABASE()')->fetchColumn()); ?><br>
+    Total students: <?php echo count($students); ?>
+</p>
 
     <?php if ($editing): ?>
         <!-- EDIT FORM: filled with the student's current values -->
